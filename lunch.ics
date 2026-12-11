@@ -6,26 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Kinkaid LS Lunch
 X-WR-CALDESC:Unofficial Kinkaid Lower School lunch menu from SAGE Dining
 BEGIN:VEVENT
-UID:kinkaid-ls-lunch-20261210@theresie13.github.io
-DTSTAMP:20261210T022739Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Lunch: Ham / Blackened Cajun Catfish / Grilled Hamburgers with Bun 
- / Turkey and American Cheese Sandwich / Ham and Cheese Sandwich / Jelly S
- andwich
-DESCRIPTION:Entrées: Ham\, Blackened Cajun Catfish\, Grilled Hamburgers wi
- th Bun\, Turkey and American Cheese Sandwich\, Ham and Cheese Sandwich\, 
- Jelly Sandwich\nSoups: Cheeseburger Macaroni Soup\nSalads: Kale Salad\, C
- hicken and Bacon Romaine Salad\, Honey Mustard Barley and Cranberry Salad
- \nSides and Vegetables: Roasted Sweet Potatoes\, Pineapple Salsa\, Orzo w
- ith Spinach\, Steamed Broccoli\nDesserts: Assorted Fresh Fruit\nSource: h
- ttps://www.sagedining.com/sites/kinkaid/menu\nMenus are subject to change
- .
-URL:https://www.sagedining.com/sites/kinkaid/menu
-END:VEVENT
-BEGIN:VEVENT
 UID:kinkaid-ls-lunch-20261211@theresie13.github.io
-DTSTAMP:20261210T022739Z
+DTSTAMP:20261211T052055Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Lunch: Herb-Roasted Turkey Breast / BBQ Chicken Drumsticks / Cheese
@@ -42,7 +24,7 @@ URL:https://www.sagedining.com/sites/kinkaid/menu
 END:VEVENT
 BEGIN:VEVENT
 UID:kinkaid-ls-lunch-20261214@theresie13.github.io
-DTSTAMP:20261210T022739Z
+DTSTAMP:20261211T052055Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Lunch: Thyme-Roasted Chicken / Chicken Alfredo Bake / Philly-Style 
@@ -59,7 +41,7 @@ URL:https://www.sagedining.com/sites/kinkaid/menu
 END:VEVENT
 BEGIN:VEVENT
 UID:kinkaid-ls-lunch-20261215@theresie13.github.io
-DTSTAMP:20261210T022739Z
+DTSTAMP:20261211T052055Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Lunch: Herb-Roasted Turkey Breast / Grilled Chicken Adobo / Baked B
@@ -77,7 +59,7 @@ URL:https://www.sagedining.com/sites/kinkaid/menu
 END:VEVENT
 BEGIN:VEVENT
 UID:kinkaid-ls-lunch-20261216@theresie13.github.io
-DTSTAMP:20261210T022739Z
+DTSTAMP:20261211T052055Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Lunch: Fajita Chicken Breast / Chicken-Fried Steak / Grilled Cheese
@@ -94,7 +76,7 @@ URL:https://www.sagedining.com/sites/kinkaid/menu
 END:VEVENT
 BEGIN:VEVENT
 UID:kinkaid-ls-lunch-20261217@theresie13.github.io
-DTSTAMP:20261210T022739Z
+DTSTAMP:20261211T052055Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Lunch: Ham / House-Breaded General Tso's Chicken / Grilled Hamburge
@@ -111,7 +93,7 @@ URL:https://www.sagedining.com/sites/kinkaid/menu
 END:VEVENT
 BEGIN:VEVENT
 UID:kinkaid-ls-lunch-20261218@theresie13.github.io
-DTSTAMP:20261210T022739Z
+DTSTAMP:20261211T052055Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Lunch: Quinoa with Fresh Herbs / Smoked Brisket / Cheese Pizza / Sm
