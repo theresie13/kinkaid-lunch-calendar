@@ -7,7 +7,7 @@ X-WR-CALNAME:Kinkaid LS Lunch
 X-WR-CALDESC:Unofficial Kinkaid Lower School lunch menu from SAGE Dining
 BEGIN:VEVENT
 UID:kinkaid-ls-lunch-20261214@theresie13.github.io
-DTSTAMP:20261212T051036Z
+DTSTAMP:20261213T035702Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Lunch: Thyme-Roasted Chicken / Chicken Alfredo Bake / Philly-Style 
@@ -24,25 +24,25 @@ URL:https://www.sagedining.com/sites/kinkaid/menu
 END:VEVENT
 BEGIN:VEVENT
 UID:kinkaid-ls-lunch-20261215@theresie13.github.io
-DTSTAMP:20261212T051036Z
+DTSTAMP:20261213T035702Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:Lunch: Herb-Roasted Turkey Breast / Grilled Chicken Adobo / Baked B
- readed Chicken Fillet / Turkey and American Cheese Sandwich / Ham and Che
- ese Sandwich / Jelly Sandwich
-DESCRIPTION:Entrées: Herb-Roasted Turkey Breast\, Grilled Chicken Adobo\, 
- Baked Breaded Chicken Fillet\, Turkey and American Cheese Sandwich\, Ham 
- and Cheese Sandwich\, Jelly Sandwich\nSoups: Spiced Sweet Potato Soup\nSa
- lads: Cucumber\, Tomato\, and Jicama Salad\, Spiced Chickpeas\, Kale Sala
- d with Root Vegetables and Apple (GF)\, Jicama\, Cucumber\, and Mango Sal
- ad\nSides and Vegetables: Mexican Rice with Fresh Tomatoes\, Simmered Cha
- rro Beans\, Buttered Carrots\nDesserts: Assorted Fresh Fruit\nSource: htt
- ps://www.sagedining.com/sites/kinkaid/menu\nMenus are subject to change.
+SUMMARY:Lunch: Herb-Roasted Turkey Breast / Baja Fish Tacos / Baked Breaded
+  Chicken Fillet / Turkey and American Cheese Sandwich / Ham and Cheese Sa
+ ndwich / Jelly Sandwich
+DESCRIPTION:Entrées: Herb-Roasted Turkey Breast\, Baja Fish Tacos\, Baked 
+ Breaded Chicken Fillet\, Turkey and American Cheese Sandwich\, Ham and Ch
+ eese Sandwich\, Jelly Sandwich\nSoups: Spiced Sweet Potato Soup\nSalads: 
+ Cucumber\, Tomato\, and Jicama Salad\, Spiced Chickpeas\, Kale Salad with
+  Root Vegetables and Apple (GF)\, Jicama\, Cucumber\, and Mango Salad\nSi
+ des and Vegetables: Mexican Rice with Fresh Tomatoes\, Simmered Charro Be
+ ans\, Buttered Carrots\nDesserts: Assorted Fresh Fruit\nSource: https://w
+ ww.sagedining.com/sites/kinkaid/menu\nMenus are subject to change.
 URL:https://www.sagedining.com/sites/kinkaid/menu
 END:VEVENT
 BEGIN:VEVENT
 UID:kinkaid-ls-lunch-20261216@theresie13.github.io
-DTSTAMP:20261212T051036Z
+DTSTAMP:20261213T035702Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Lunch: Fajita Chicken Breast / Chicken-Fried Steak / Grilled Cheese
@@ -59,7 +59,7 @@ URL:https://www.sagedining.com/sites/kinkaid/menu
 END:VEVENT
 BEGIN:VEVENT
 UID:kinkaid-ls-lunch-20261217@theresie13.github.io
-DTSTAMP:20261212T051036Z
+DTSTAMP:20261213T035702Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Lunch: Ham / House-Breaded General Tso's Chicken / Grilled Hamburge
@@ -72,24 +72,6 @@ DESCRIPTION:Entrées: Ham\, House-Breaded General Tso's Chicken\, Grilled H
  Berry and Cranberry Salad\nSides and Vegetables: White Rice\, Sautéed Ye
  llow Squash\nDesserts: Assorted Fresh Fruit\nSource: https://www.sagedini
  ng.com/sites/kinkaid/menu\nMenus are subject to change.
-URL:https://www.sagedining.com/sites/kinkaid/menu
-END:VEVENT
-BEGIN:VEVENT
-UID:kinkaid-ls-lunch-20261218@theresie13.github.io
-DTSTAMP:20261212T051036Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Lunch: Quinoa with Fresh Herbs / Smoked Brisket / Cheese Pizza / Sm
- oked Gouda Mac & Cheese / Turkey and American Cheese Sandwich / Ham and C
- heese Sandwich / Jelly Sandwich
-DESCRIPTION:Entrées: Quinoa with Fresh Herbs\, Smoked Brisket\, Cheese Piz
- za\, Smoked Gouda Mac & Cheese\, Turkey and American Cheese Sandwich\, Ha
- m and Cheese Sandwich\, Jelly Sandwich\nSoups: Chicken and Wild Rice Soup
- \nSalads: Chicken\, Bacon\, and Ranch Salad with English Cucumbers\, Appl
- e and Cranberry Turkey Salad\, Caesar Salad\nSides and Vegetables: Creame
- d Spinach\nDesserts: Assorted Fresh Fruit\, Chocolate Chip Cookies\nSourc
- e: https://www.sagedining.com/sites/kinkaid/menu\nMenus are subject to ch
- ange.
 URL:https://www.sagedining.com/sites/kinkaid/menu
 END:VEVENT
 END:VCALENDAR
