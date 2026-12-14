@@ -7,42 +7,42 @@ X-WR-CALNAME:Kinkaid LS Lunch
 X-WR-CALDESC:Unofficial Kinkaid Lower School lunch menu from SAGE Dining
 BEGIN:VEVENT
 UID:kinkaid-ls-lunch-20261214@theresie13.github.io
-DTSTAMP:20261213T035702Z
+DTSTAMP:20261214T031933Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Lunch: Thyme-Roasted Chicken / Chicken Alfredo Bake / Philly-Style 
- Cheesesteak / Baked Manicotti / Turkey and American Cheese Sandwich / Ham
-  and Cheese Sandwich / Jelly Sandwich
+ Cheesesteak / Turkey and American Cheese Sandwich / Ham and Cheese Sandwi
+ ch / Jelly Sandwich
 DESCRIPTION:Entrées: Thyme-Roasted Chicken\, Chicken Alfredo Bake\, Philly
- -Style Cheesesteak\, Baked Manicotti\, Turkey and American Cheese Sandwic
- h\, Ham and Cheese Sandwich\, Jelly Sandwich\nSoups: Creamy Tomato-Basil 
- Soup\nSalads: Moroccan Lentil and Chickpea Salad\, Balsamic Chicken and A
- pple Salad\, Quinoa and Green Grape Salad\nSides and Vegetables: Seasoned
-  Green Beans\nDesserts: Assorted Fresh Fruit\nSource: https://www.sagedin
- ing.com/sites/kinkaid/menu\nMenus are subject to change.
+ -Style Cheesesteak\, Turkey and American Cheese Sandwich\, Ham and Cheese
+  Sandwich\, Jelly Sandwich\nSoups: Creamy Tomato-Basil Soup\nSalads: Moro
+ ccan Lentil and Chickpea Salad\, Balsamic Chicken and Apple Salad\, Quino
+ a and Green Grape Salad\nSides and Vegetables: Roasted Red Potatoes\, Sea
+ soned Green Beans\nDesserts: Assorted Fresh Fruit\nSource: https://www.sa
+ gedining.com/sites/kinkaid/menu\nMenus are subject to change.
 URL:https://www.sagedining.com/sites/kinkaid/menu
 END:VEVENT
 BEGIN:VEVENT
 UID:kinkaid-ls-lunch-20261215@theresie13.github.io
-DTSTAMP:20261213T035702Z
+DTSTAMP:20261214T031933Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:Lunch: Herb-Roasted Turkey Breast / Baja Fish Tacos / Baked Breaded
-  Chicken Fillet / Turkey and American Cheese Sandwich / Ham and Cheese Sa
- ndwich / Jelly Sandwich
-DESCRIPTION:Entrées: Herb-Roasted Turkey Breast\, Baja Fish Tacos\, Baked 
- Breaded Chicken Fillet\, Turkey and American Cheese Sandwich\, Ham and Ch
- eese Sandwich\, Jelly Sandwich\nSoups: Spiced Sweet Potato Soup\nSalads: 
- Cucumber\, Tomato\, and Jicama Salad\, Spiced Chickpeas\, Kale Salad with
-  Root Vegetables and Apple (GF)\, Jicama\, Cucumber\, and Mango Salad\nSi
- des and Vegetables: Mexican Rice with Fresh Tomatoes\, Simmered Charro Be
- ans\, Buttered Carrots\nDesserts: Assorted Fresh Fruit\nSource: https://w
- ww.sagedining.com/sites/kinkaid/menu\nMenus are subject to change.
+SUMMARY:Lunch: Herb-Roasted Turkey Breast / Baja Fish Tacos / Chicken & Waf
+ fle Sandwich / Turkey and American Cheese Sandwich / Ham and Cheese Sandw
+ ich / Jelly Sandwich
+DESCRIPTION:Entrées: Herb-Roasted Turkey Breast\, Baja Fish Tacos\, Chicke
+ n & Waffle Sandwich\, Turkey and American Cheese Sandwich\, Ham and Chees
+ e Sandwich\, Jelly Sandwich\nSoups: Spiced Sweet Potato Soup\nSalads: Cuc
+ umber\, Tomato\, and Jicama Salad\, Spiced Chickpeas\, Kale Salad with Ro
+ ot Vegetables and Apple (GF)\, Jicama\, Cucumber\, and Mango Salad\nSides
+  and Vegetables: Mexican Rice with Fresh Tomatoes\, Simmered Charro Beans
+ \, Buttered Carrots\nDesserts: Assorted Fresh Fruit\nSource: https://www.
+ sagedining.com/sites/kinkaid/menu\nMenus are subject to change.
 URL:https://www.sagedining.com/sites/kinkaid/menu
 END:VEVENT
 BEGIN:VEVENT
 UID:kinkaid-ls-lunch-20261216@theresie13.github.io
-DTSTAMP:20261213T035702Z
+DTSTAMP:20261214T031933Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Lunch: Fajita Chicken Breast / Chicken-Fried Steak / Grilled Cheese
@@ -52,26 +52,26 @@ DESCRIPTION:Entrées: Fajita Chicken Breast\, Chicken-Fried Steak\, Grilled
   Cheese\, Turkey and American Cheese Sandwich\, Ham and Cheese Sandwich\,
   Jelly Sandwich\nSoups: Beef and Barley Soup\nSalads: Southwestern Corn a
  nd Avocado Salad\, Broccoli Barley Salad\, Spinach\, Bacon\, Cheddar\, an
- d Egg Salad\nSides and Vegetables: Garlic Mashed Red Potatoes\, Steamed B
- roccolini\nDesserts: Assorted Fresh Fruit\nSource: https://www.sagedining
- .com/sites/kinkaid/menu\nMenus are subject to change.
+ d Egg Salad\nSides and Vegetables: Texas-Style Cream Gravy\, Garlic Mashe
+ d Red Potatoes\, Steamed Broccolini\nDesserts: Assorted Fresh Fruit\nSour
+ ce: https://www.sagedining.com/sites/kinkaid/menu\nMenus are subject to c
+ hange.
 URL:https://www.sagedining.com/sites/kinkaid/menu
 END:VEVENT
 BEGIN:VEVENT
 UID:kinkaid-ls-lunch-20261217@theresie13.github.io
-DTSTAMP:20261213T035702Z
+DTSTAMP:20261214T031933Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:Lunch: Ham / House-Breaded General Tso's Chicken / Grilled Hamburge
- rs with Bun / Turkey and American Cheese Sandwich / Ham and Cheese Sandwi
- ch / Jelly Sandwich
-DESCRIPTION:Entrées: Ham\, House-Breaded General Tso's Chicken\, Grilled H
- amburgers with Bun\, Turkey and American Cheese Sandwich\, Ham and Cheese
-  Sandwich\, Jelly Sandwich\nSoups: Cream of Broccoli Soup\nSalads: Three-
- Bean Salad\, The Green Salad with Avocado Green Goddess Dressing\, Wheat 
- Berry and Cranberry Salad\nSides and Vegetables: White Rice\, Sautéed Ye
- llow Squash\nDesserts: Assorted Fresh Fruit\nSource: https://www.sagedini
- ng.com/sites/kinkaid/menu\nMenus are subject to change.
+SUMMARY:Lunch: Ham / Cheese Pizza / Grilled Hamburgers with Bun / Turkey an
+ d American Cheese Sandwich / Ham and Cheese Sandwich / Jelly Sandwich
+DESCRIPTION:Entrées: Ham\, Cheese Pizza\, Grilled Hamburgers with Bun\, Tu
+ rkey and American Cheese Sandwich\, Ham and Cheese Sandwich\, Jelly Sandw
+ ich\nSoups: Cream of Broccoli Soup\nSalads: Three-Bean Salad\, The Green 
+ Salad with Avocado Green Goddess Dressing\, Wheat Berry and Cranberry Sal
+ ad\nSides and Vegetables: Baked Tater Tots\, Sautéed Yellow Squash\nDess
+ erts: Assorted Fresh Fruit\, Ice Cream Sandwiches\nSource: https://www.sa
+ gedining.com/sites/kinkaid/menu\nMenus are subject to change.
 URL:https://www.sagedining.com/sites/kinkaid/menu
 END:VEVENT
 END:VCALENDAR
