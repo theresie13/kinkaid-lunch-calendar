@@ -6,26 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Kinkaid LS Lunch
 X-WR-CALDESC:Unofficial Kinkaid Lower School lunch menu from SAGE Dining
 BEGIN:VEVENT
-UID:kinkaid-ls-lunch-20261215@theresie13.github.io
-DTSTAMP:20261215T093200Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Lunch: Herb-Roasted Turkey Breast / Baja Fish Tacos / Chicken & Waf
- fle Sandwich / Turkey and American Cheese Sandwich / Ham and Cheese Sandw
- ich / Jelly Sandwich
-DESCRIPTION:Entrées: Herb-Roasted Turkey Breast\, Baja Fish Tacos\, Chicke
- n & Waffle Sandwich\, Turkey and American Cheese Sandwich\, Ham and Chees
- e Sandwich\, Jelly Sandwich\nSoups: Spiced Sweet Potato Soup\nSalads: Cuc
- umber\, Tomato\, and Jicama Salad\, Spiced Chickpeas\, Kale Salad with Ro
- ot Vegetables and Apple (GF)\, Jicama\, Cucumber\, and Mango Salad\nSides
-  and Vegetables: Mexican Rice with Fresh Tomatoes\, Simmered Charro Beans
- \, Buttered Carrots\nDesserts: Assorted Fresh Fruit\nSource: https://www.
- sagedining.com/sites/kinkaid/menu\nMenus are subject to change.
-URL:https://www.sagedining.com/sites/kinkaid/menu
-END:VEVENT
-BEGIN:VEVENT
 UID:kinkaid-ls-lunch-20261216@theresie13.github.io
-DTSTAMP:20261215T093200Z
+DTSTAMP:20261216T053516Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Lunch: Fajita Chicken Breast / Chicken-Fried Steak / Grilled Cheese
@@ -43,7 +25,7 @@ URL:https://www.sagedining.com/sites/kinkaid/menu
 END:VEVENT
 BEGIN:VEVENT
 UID:kinkaid-ls-lunch-20261217@theresie13.github.io
-DTSTAMP:20261215T093200Z
+DTSTAMP:20261216T053516Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Lunch: Ham / Cheese Pizza / Grilled Hamburgers with Bun / Turkey an
